@@ -1,8 +1,23 @@
-## Goal
+# Iteration 1 Plan
+
+***
+
+### Goal:
 
 # Features
 
-# Acceptance Criteria 
+***
+
+# Tasks
+
+***
+
+# Evaluation Criteria 
+
+***
+
 
 # Retrospective 
+
+***
 
