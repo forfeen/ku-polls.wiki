@@ -6,18 +6,12 @@
 
 # Features
 
-***
 
 # Tasks
 
-***
 
 # Evaluation Criteria 
 
-***
-
 
 # Retrospective 
-
-***
 
